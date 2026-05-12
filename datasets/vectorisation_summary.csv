@@ -1,0 +1,4 @@
+﻿data_type,method,purpose,output_file
+Text,CountVectorizer,Counts repeated words in article titles and search terms,vectorisation_comparison_count_vs_tfidf.csv
+Text,TF-IDF,Highlights distinctive and meaningful keywords,vectorisation_comparison_count_vs_tfidf.csv
+Image,Brightness / Contrast / Aspect Ratio,Converts images into numerical visual features,image_features.csv

@@ -1,0 +1,4 @@
+﻿dataset,source,type,rows_collected
+Dataset 1 - ArchDaily architecture,ArchDaily,article text + links,54
+Dataset 2 - BBC nature and animal patterns,BBC,article text + links,156
+Dataset 3 - MIT research and computation,MIT News,research article text + links,201

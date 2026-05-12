@@ -1,0 +1,4 @@
+﻿stage,description,output_file
+API interaction,OpenAI API used to interpret K-means clusters,api_generated_cluster_interpretations.csv
+API output,"Generated cluster names, keywords, design logic, and animation behaviours",api_generated_cluster_interpretations.csv
+Processing input,Merged API labels with image feature data for Processing animation,processing_animation_data_with_api_labels.csv
